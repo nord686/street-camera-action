@@ -2,8 +2,7 @@
 
 Black & white street photography shot on iPhone. People, light and birds — wherever I am.
 
-- **Portfolio:** https://headless-binjohrkabs-streetcameraaction-1412.wixsite... 
-  https://headless-binjohrkabs-streetcameraaction-1412.wix-site-host.com
+- **Portfolio:** https://headless-binjohrkabs-streetcameraaction-1412.wix-site-host.com
 - **Instagram:** https://www.instagram.com/street.camera.action/
 - **Free iPhone wallpapers — STREET WALLS Vol. 1 (6 frames, 1170×2532):** https://files.catbox.moe/mwbuhy.zip
 - **Collaborations, features, prints:** DM on Instagram.
