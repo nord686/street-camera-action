@@ -1,4 +1,4 @@
-# Andy — iPhone Street Photography
+# ANDY MORO — STREET
 
 Black & white street photography shot on iPhone. People, light and birds — wherever I am.
 
