@@ -6,6 +6,7 @@ Black & white street photography shot on iPhone. People, light and birds — whe
 - **Instagram:** https://www.instagram.com/street.camera.action/
 - **Email:** street.camera.action@gmail.com
 - **Prints — signed editions:** https://andymoro.surge.sh/prints.html
+- **Press kit — bio, images, licensing:** https://andymoro.surge.sh/press.html
 - **Free iPhone wallpapers — STREET WALLS Vol. 1 (6 frames, 1170×2532):** https://files.catbox.moe/nl720q.zip
 - **Collaborations, features, prints, licensing:** email street.camera.action@gmail.com or DM on Instagram.
 
@@ -13,7 +14,7 @@ Black & white street photography shot on iPhone. People, light and birds — whe
 
 | | |
 |---|---|
-| ![Behind Glass I](https://files.catbox.moe/5w3yiv.jpg) | ![Behind Glass II](https://files.catbox.moe/nlm1ll.jpg) |
+| ![Behind Glass I](https://andymoro.surge.sh/assets/behind-glass-1.jpg) | ![Behind Glass II](https://andymoro.surge.sh/assets/behind-glass-2.jpg) |
 | Behind Glass — I | Behind Glass — II |
 
 One afternoon outside an office window: a room of quiet work, cut by blinds and held behind glass. Shot on iPhone, black and white.
