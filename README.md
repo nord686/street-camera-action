@@ -6,7 +6,19 @@ Black & white street photography shot on iPhone. People, light and birds — whe
 - **Instagram:** https://www.instagram.com/street.camera.action/
 - **Email:** street.camera.action@gmail.com
 - **Free iPhone wallpapers — STREET WALLS Vol. 1 (6 frames, 1170×2532):** https://files.catbox.moe/nl720q.zip
-- **Collaborations, features, prints:** DM on Instagram.
+- **Collaborations, features, prints, licensing:** email street.camera.action@gmail.com or DM on Instagram.
+
+## Behind Glass — new series (2026)
+
+| | |
+|---|---|
+| ![Behind Glass I](https://files.catbox.moe/5w3yiv.jpg) | ![Behind Glass II](https://files.catbox.moe/nlm1ll.jpg) |
+| Behind Glass — I | Behind Glass — II |
+
+One afternoon outside an office window: a room of quiet work, cut by blinds and held behind glass. Shot on iPhone, black and white.
+
+- **Carousel:** https://www.instagram.com/street.camera.action/p/DhCw33kgNe7/
+- **Short reel (Gidge · Midra):** https://www.instagram.com/street.camera.action/reel/DhC1eCVOeGV/
 
 ## Selected work
 
@@ -26,14 +38,12 @@ Black & white street photography shot on iPhone. People, light and birds — whe
 |---|---|
 | ![The watcher](https://i.imgur.com/fDHwKBM.jpeg) | ![Between us](https://i.imgur.com/e3sOrz3.jpeg) |
 | The watcher | Between us |
-| ![The fisherman](https://i.imgur.com/oviAbfI.jpeg) | ![Feeding time](https://i.imgur.com/TQSTm9U.jpeg) |
-| The fisherman | Feeding time |
-| ![White cat](https://i.imgur.com/CFNzeKW.jpeg) | ![Low sun](https://i.imgur.com/FDVAMad.jpeg) |
-| White cat | Low sun |
-| ![The sweeper](https://i.imgur.com/wsJsCJ5.jpeg) | ![Shutters](https://i.imgur.com/3qojnOT.jpeg) |
-| The sweeper | Shutters |
-| ![After rain](https://i.imgur.com/V0PRgZw.jpeg) | |
-| After rain | |
+| ![The fisherman](https://i.imgur.com/oviAbfI.jpeg) | ![White cat](https://i.imgur.com/CFNzeKW.jpeg) |
+| The fisherman | White cat |
+| ![Low sun](https://i.imgur.com/FDVAMad.jpeg) | ![The sweeper](https://i.imgur.com/wsJsCJ5.jpeg) |
+| Low sun | The sweeper |
+| ![Shutters](https://i.imgur.com/3qojnOT.jpeg) | ![After rain](https://i.imgur.com/V0PRgZw.jpeg) |
+| Shutters | After rain |
 
 ## Series
 
