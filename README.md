@@ -72,7 +72,7 @@ One afternoon outside an office window: a room of quiet work, cut by blinds and 
 - **FOTOAWARD 2026** — application submitted
 - **Boooooom Photo Awards 2026** — Street; **Street Photography Magazine**; **F-Stop Magazine #141**; **Smartphone Photography Competition 2026**
 - **Medium essays:** *Light & Company: Street Photographs Made Only on an iPhone* and *Behind Glass: two frames through a window* — https://medium.com/@street.camera.action
-- **Substack:** *Behind Glass: two frames through a window* — https://andymorostreet.substack.com/p/behind-glass-two-frames-through-a
+- **Substack:** *Behind Glass: two frames through a window* — https://andymorostreet.substack.com/p/behind-glass-two-frames-through-a ; *What I Ask Before I Submit a Street Photograph* — https://andymorostreet.substack.com/p/what-i-ask-before-i-submit-a-street
 
 ## Series
 
