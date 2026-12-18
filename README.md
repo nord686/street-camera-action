@@ -11,6 +11,8 @@ Black & white street photography shot on iPhone. People, light and birds — whe
 - **Digital zine — Light & Company ($12 PDF):** https://andymoro.pocketsflow.com/6b24f8790d03a5da58c35694
 - **Press kit — bio, images, licensing:** https://andymoro.surge.sh/press.html
 - **Light & Company — Substack:** https://andymorostreet.substack.com/
+- **Medium:** https://medium.com/@street.camera.action
+- **Reddit:** https://www.reddit.com/user/andymorophoto/
 - **Free iPhone wallpapers — STREET WALLS Vol. 1 (6 frames, 1170×2532):** https://files.catbox.moe/nl720q.zip
 - **Collaborations, features, prints, licensing:** email street.camera.action@gmail.com or DM on Instagram.
 
@@ -56,6 +58,16 @@ One afternoon outside an office window: a room of quiet work, cut by blinds and 
 | Low sun | The sweeper |
 | ![Shutters](https://i.imgur.com/3qojnOT.jpeg) | ![After rain](https://i.imgur.com/V0PRgZw.jpeg) |
 | Shutters | After rain |
+
+
+## Selected submissions & writing (2026)
+
+- **Sony World Photography Awards 2027** — Single Image / Street Photography, 3 frames (2026, free entry)
+- **LensCulture Art Photography Awards 2027** — single entry: *Behind Glass — Afternoon Window* ([public entry](https://www.lensculture.com/submissions/f70cecbe-80eb-40e2-907e-d1b7f1839c3f/public))
+- **FOTOAWARD 2026** — application submitted
+- **Boooooom Photo Awards 2026** — Street; **Street Photography Magazine**; **F-Stop Magazine #141**; **Smartphone Photography Competition 2026**
+- **Medium essays:** *Light & Company: Street Photographs Made Only on an iPhone* and *Behind Glass: two frames through a window* — https://medium.com/@street.camera.action
+- **Substack:** *Behind Glass: two frames through a window* — https://andymorostreet.substack.com/p/behind-glass-two-frames-through-a
 
 ## Series
 
