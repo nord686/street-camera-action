@@ -4,12 +4,21 @@ Black & white street photography shot on iPhone. People, light and birds — whe
 
 - **Portfolio:** https://andymoro.surge.sh
 - **Instagram:** https://www.instagram.com/street.camera.action/
+- **Threads:** https://www.threads.com/@street.camera.andy
 - **Email:** street.camera.action@gmail.com
 - **Prints — signed editions:** https://andymoro.surge.sh/prints.html
+- **Trade sheet — for interior designers & architects:** https://andymoro.surge.sh/trade.html
+- **Digital zine — Light & Company ($12 PDF):** https://andymoro.pocketsflow.com/6b24f8790d03a5da58c35694
 - **Press kit — bio, images, licensing:** https://andymoro.surge.sh/press.html
 - **Light & Company — Substack:** https://andymorostreet.substack.com/
 - **Free iPhone wallpapers — STREET WALLS Vol. 1 (6 frames, 1170×2532):** https://files.catbox.moe/nl720q.zip
 - **Collaborations, features, prints, licensing:** email street.camera.action@gmail.com or DM on Instagram.
+
+## Light & Company — new digital zine (2026)
+
+15 pages, 12 black-and-white street photographs made on iPhone between 2024 and 2026. PDF, instant download — $12.
+
+**Buy:** https://andymoro.pocketsflow.com/6b24f8790d03a5da58c35694
 
 ## Behind Glass — new series (2026)
 
