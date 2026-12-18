@@ -8,7 +8,7 @@ Black & white street photography shot on iPhone. People, light and birds — whe
 - **Email:** street.camera.action@gmail.com
 - **Prints — signed editions:** https://andymoro.surge.sh/prints.html
 - **Trade sheet — for interior designers & architects:** https://andymoro.surge.sh/trade.html
-- **Digital zine — Light & Company ($12 PDF):** https://andymoro.pocketsflow.com/6b24f8790d03a5da58c35694
+- **Digital zine — Light & Company ($12 PDF):** https://andymoro.surge.sh/zine.html — [buy on Pocketsflow](https://andymoro.pocketsflow.com/6b24f8790d03a5da58c35694)
 - **Press kit — bio, images, licensing:** https://andymoro.surge.sh/press.html
 - **Light & Company — Substack:** https://andymorostreet.substack.com/
 - **Medium:** https://medium.com/@street.camera.action
@@ -21,6 +21,8 @@ Black & white street photography shot on iPhone. People, light and birds — whe
 15 pages, 12 black-and-white street photographs made on iPhone between 2024 and 2026. PDF, instant download — $12.
 
 **Buy:** https://andymoro.pocketsflow.com/6b24f8790d03a5da58c35694
+
+**About the zine:** https://andymoro.surge.sh/zine.html
 
 ## Behind Glass — new series (2026)
 
