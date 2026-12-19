@@ -5,6 +5,8 @@ Black & white street photography shot on iPhone. People, light and birds — whe
 - **Portfolio:** https://andymoro.surge.sh
 - **Instagram:** https://www.instagram.com/street.camera.action/
 - **Threads:** https://www.threads.com/@street.camera.andy
+- **YouTube:** https://www.youtube.com/@andymorostreet — *Light & Company*, a 21-second film: https://youtu.be/rpnBuKl5z0g
+- **Quora:** https://www.quora.com/profile/Andy-Moro-9
 - **Email:** street.camera.action@gmail.com
 - **Prints — signed editions:** https://andymoro.surge.sh/prints.html
 - **Trade sheet — for interior designers & architects:** https://andymoro.surge.sh/trade.html
@@ -75,7 +77,7 @@ One afternoon outside an office window: a room of quiet work, cut by blinds and 
 - **FOTOAWARD 2026** — application submitted
 - **Boooooom Photo Awards 2026** — Street; **Street Photography Magazine**; **F-Stop Magazine #141**; **Smartphone Photography Competition 2026**
 - **Medium essays:** *Light & Company: Street Photographs Made Only on an iPhone* and *Behind Glass: two frames through a window* — https://medium.com/@street.camera.action
-- **Substack:** *Behind Glass: two frames through a window* — https://andymorostreet.substack.com/p/behind-glass-two-frames-through-a ; *What I Ask Before I Submit a Street Photograph* — https://andymorostreet.substack.com/p/what-i-ask-before-i-submit-a-street
+- **Substack:** *Behind Glass: two frames through a window* — https://andymorostreet.substack.com/p/behind-glass-two-frames-through-a ; *What I Ask Before I Submit a Street Photograph* — https://andymorostreet.substack.com/p/what-i-ask-before-i-submit-a-street ; *Light & Company — the zine* — https://andymorostreet.substack.com/p/light-and-company-the-zine ; *Light & Company, in motion* — https://andymorostreet.substack.com/p/light-and-company-in-motion
 
 ## Series
 
