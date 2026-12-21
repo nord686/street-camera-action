@@ -10,6 +10,7 @@ Black & white street photography shot on iPhone. People, light and birds — whe
 - **Email:** street.camera.action@gmail.com
 - **Prints — signed editions:** https://andymoro.surge.sh/prints.html
 - **Redbubble shop — tees, totes, cases, posters (worldwide shipping):** https://www.redbubble.com/people/andymoro/shop
+- **LCE Photographer of the Year 2027 — nine live entries & People's Choice vote:** https://andymoro.surge.sh/lce-2027.html
 - **Trade sheet — for interior designers & architects:** https://andymoro.surge.sh/trade.html
 - **Digital zine — Light & Company ($12 PDF):** https://andymoro.surge.sh/zine.html — [buy on Pocketsflow](https://andymoro.pocketsflow.com/6b24f8790d03a5da58c35694)
 - **Press kit — bio, images, licensing:** https://andymoro.surge.sh/press.html
@@ -38,6 +39,7 @@ One afternoon outside an office window: a room of quiet work, cut by blinds and 
 
 - **Carousel:** https://www.instagram.com/street.camera.action/p/DhCw33kgNe7/
 - **Short reel (Gidge · Midra):** https://www.instagram.com/street.camera.action/reel/DhC1eCVOeGV/
+- **Short film, 12 sec:** https://youtube.com/shorts/2hz-AKKjKf4
 
 ## Selected work
 
@@ -67,13 +69,14 @@ One afternoon outside an office window: a room of quiet work, cut by blinds and 
 
 ## Selected submissions & writing (2026)
 
+- **LCE Photographer of the Year 2027** — nine category entries (Street, Action, After Dark, Birds, Creative, Macro, Pets, Portrait, Travel); all nine now live in the gallery, People's Choice vote open: https://andymoro.surge.sh/lce-2027.html
 - **Sony World Photography Awards 2027** — Single Image / Street Photography, 3 frames (2026, free entry)
 - **Siena International Photo Awards 2027** — *The Watcher*, Street Photography (free entry)
 - **RPS International Photography Exhibition 168** — *The Watcher*, single-image entry (free entry)
 - **Black+White Photography (UK)** — Salon (10 frames), Smartshots (4 frames), Last Frame (*The Watcher*)
 - **Little Light Gallery — Open Call: Light** — *Behind Glass I — Afternoon Window*, *Light and Birds* (submitted; exhibition January 2027)
 - **B&W Athens 2027** (Blank Wall Gallery) — five photographs
-- **LCE Photographer of the Year 2027** — nine category entries: Street, Action, After Dark, Birds, Creative, Macro, Pets, Portrait, Travel
+- **LCE Photographer of the Year 2027** — nine category entries, all live in the gallery (People's Choice vote open)
 - **Creative Photo Awards 2027** (Siena Awards) — Conceptual entry, *Feeding Time* (free entry)
 - **Photoville Festival 2027** (NYC) — outdoor exhibition proposal, *Light & Company — Street Photographs Made Only on an iPhone* (submitted, free entry)
 - **LensCulture Art Photography Awards 2027** — single entry: *Behind Glass — Afternoon Window* ([public entry](https://www.lensculture.com/submissions/f70cecbe-80eb-40e2-907e-d1b7f1839c3f/public))
@@ -81,7 +84,7 @@ One afternoon outside an office window: a room of quiet work, cut by blinds and 
 - **FOTOAWARD 2026** — application submitted
 - **Boooooom Photo Awards 2026** — Street; **Street Photography Magazine**; **F-Stop Magazine #141**; **Smartphone Photography Competition 2026**
 - **Medium essays:** *Light & Company: Street Photographs Made Only on an iPhone* and *Behind Glass: two frames through a window* — https://medium.com/@street.camera.action
-- **Substack:** *Behind Glass: two frames through a window* — https://andymorostreet.substack.com/p/behind-glass-two-frames-through-a ; *What I Ask Before I Submit a Street Photograph* — https://andymorostreet.substack.com/p/what-i-ask-before-i-submit-a-street ; *Light & Company in motion* — https://andymorostreet.substack.com/p/light-and-company-in-motion ; *The shadow is the subject* — https://andymorostreet.substack.com/p/the-shadow-is-the-subject ; *Light & Company — the zine* — https://andymorostreet.substack.com/p/light-and-company-the-zine
+- **Substack:** *Behind Glass: two frames through a window* — https://andymorostreet.substack.com/p/behind-glass-two-frames-through-a-window ; *What I Ask Before I Submit a Street Photograph* — https://andymorostreet.substack.com/p/what-i-ask-before-i-submit-a-street ; *Light & Company in motion* — https://andymorostreet.substack.com/p/light-and-company-in-motion ; *The shadow is the subject* — https://andymorostreet.substack.com/p/the-shadow-is-the-subject ; *Light & Company — the zine* — https://andymorostreet.substack.com/p/light-and-company-the-zine
 
 ## Series
 
