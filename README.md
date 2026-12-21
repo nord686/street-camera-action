@@ -76,7 +76,6 @@ One afternoon outside an office window: a room of quiet work, cut by blinds and 
 - **Black+White Photography (UK)** — Salon (10 frames), Smartshots (4 frames), Last Frame (*The Watcher*)
 - **Little Light Gallery — Open Call: Light** — *Behind Glass I — Afternoon Window*, *Light and Birds* (submitted; exhibition January 2027)
 - **B&W Athens 2027** (Blank Wall Gallery) — five photographs
-- **LCE Photographer of the Year 2027** — nine category entries, all live in the gallery (People's Choice vote open)
 - **Creative Photo Awards 2027** (Siena Awards) — Conceptual entry, *Feeding Time* (free entry)
 - **Photoville Festival 2027** (NYC) — outdoor exhibition proposal, *Light & Company — Street Photographs Made Only on an iPhone* (submitted, free entry)
 - **LensCulture Art Photography Awards 2027** — single entry: *Behind Glass — Afternoon Window* ([public entry](https://www.lensculture.com/submissions/f70cecbe-80eb-40e2-907e-d1b7f1839c3f/public))
