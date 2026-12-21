@@ -4,6 +4,8 @@ Black & white street photography shot on iPhone. People, light and birds — whe
 
 - **Portfolio:** https://andymoro.surge.sh
 - **Instagram:** https://www.instagram.com/street.camera.action/
+- **YouTube:** https://www.youtube.com/@andymorostreet
+- **Quora:** https://www.quora.com/profile/Andy-Moro-9
 - **Threads:** https://www.threads.com/@street.camera.andy
 - **Email:** street.camera.action@gmail.com
 - **Prints — signed editions:** https://andymoro.surge.sh/prints.html
@@ -67,6 +69,9 @@ One afternoon outside an office window: a room of quiet work, cut by blinds and 
 - **Sony World Photography Awards 2027** — Single Image / Street Photography, 3 frames (2026, free entry)
 - **Siena International Photo Awards 2027** — *The Watcher*, Street Photography (free entry)
 - **RPS International Photography Exhibition 168** — *The Watcher*, single-image entry (free entry)
+- **Black+White Photography (UK)** — Salon (10 frames), Smartshots (4 frames), Last Frame (*The Watcher*)
+- **Little Light Gallery — Open Call: Light** — *Behind Glass I — Afternoon Window*, *Light and Birds* (submitted; exhibition January 2027)
+- **B&W Athens 2027** (Blank Wall Gallery) — five photographs
 - **LCE Photographer of the Year 2027** — nine category entries: Street, Action, After Dark, Birds, Creative, Macro, Pets, Portrait, Travel
 - **Creative Photo Awards 2027** (Siena Awards) — Conceptual entry, *Feeding Time* (free entry)
 - **Photoville Festival 2027** (NYC) — outdoor exhibition proposal, *Light & Company — Street Photographs Made Only on an iPhone* (submitted, free entry)
@@ -75,7 +80,7 @@ One afternoon outside an office window: a room of quiet work, cut by blinds and 
 - **FOTOAWARD 2026** — application submitted
 - **Boooooom Photo Awards 2026** — Street; **Street Photography Magazine**; **F-Stop Magazine #141**; **Smartphone Photography Competition 2026**
 - **Medium essays:** *Light & Company: Street Photographs Made Only on an iPhone* and *Behind Glass: two frames through a window* — https://medium.com/@street.camera.action
-- **Substack:** *Behind Glass: two frames through a window* — https://andymorostreet.substack.com/p/behind-glass-two-frames-through-a ; *What I Ask Before I Submit a Street Photograph* — https://andymorostreet.substack.com/p/what-i-ask-before-i-submit-a-street ; *Light & Company — the zine* — https://andymorostreet.substack.com/p/light-and-company-the-zine
+- **Substack:** *Behind Glass: two frames through a window* — https://andymorostreet.substack.com/p/behind-glass-two-frames-through-a ; *What I Ask Before I Submit a Street Photograph* — https://andymorostreet.substack.com/p/what-i-ask-before-i-submit-a-street ; *Light & Company in motion* — https://andymorostreet.substack.com/p/light-and-company-in-motion ; *The shadow is the subject* — https://andymorostreet.substack.com/p/the-shadow-is-the-subject ; *Light & Company — the zine* — https://andymorostreet.substack.com/p/light-and-company-the-zine
 
 ## Series
 
