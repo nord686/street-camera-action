@@ -3,13 +3,14 @@
 Black & white street photography shot on iPhone. People, light and birds — wherever I am.
 
 - **Portfolio:** https://andymoro.surge.sh
+- **What the Street Keeps — ten-frame series:** https://andymoro.surge.sh/what-the-street-keeps.html
+- **What the Street Keeps — Behance:** https://www.behance.net/gallery/260349689/What-the-Street-Keeps-iPhone-only-street-photography
 - **Light & Company — ten-frame essay:** https://andymoro.surge.sh/light-and-company.html
 - **Instagram:** https://www.instagram.com/street.camera.action/
 - **YouTube:** https://www.youtube.com/@andymorostreet
 - **Quora:** https://www.quora.com/profile/Andy-Moro-9
 - **Threads:** https://www.threads.com/@street.camera.andy
 - **YouTube:** https://www.youtube.com/@andymorostreet — *Light & Company*, a 21-second film: https://youtu.be/rpnBuKl5z0g
-- **Quora:** https://www.quora.com/profile/Andy-Moro-9
 - **Email:** street.camera.action@gmail.com
 - **Prints — signed editions:** https://andymoro.surge.sh/prints.html
 - **Redbubble shop — tees, totes, cases, posters (worldwide shipping):** https://www.redbubble.com/people/andymoro/shop
@@ -30,6 +31,15 @@ Black & white street photography shot on iPhone. People, light and birds — whe
 **Buy:** https://andymoro.pocketsflow.com/6b24f8790d03a5da58c35694
 
 **About the zine:** https://andymoro.surge.sh/zine.html
+
+## What the Street Keeps — series (2026)
+
+Ten black-and-white photographs about the quiet architecture of everyday life: thresholds, doors, stairs, tunnels, windows and old brick, and the traces people leave on them. Shot only on iPhone, unposed, edited without generating or altering content.
+
+- **Series page + essay:** https://andymoro.surge.sh/what-the-street-keeps.html
+- **Behance:** https://www.behance.net/gallery/260349689/What-the-Street-Keeps-iPhone-only-street-photography
+- **Signed prints (four from the series):** https://andymoro.surge.sh/prints.html
+- **Submissions:** Luis Ferreira Alves International Photography Competition 2026–2027 (10 photographs); Harmattan — Togo Photo Festival 2027 (12 images + statement + CV)
 
 ## Behind Glass — new series (2026)
 
@@ -73,7 +83,9 @@ One afternoon outside an office window: a room of quiet work, cut by blinds and 
 ## Selected submissions & writing (2026)
 
 - **LCE Photographer of the Year 2027** — nine category entries (Street, Action, After Dark, Birds, Creative, Macro, Pets, Portrait, Travel); all nine now live in the gallery, People's Choice vote open: https://andymoro.surge.sh/lce-2027.html
-- **Sony World Photography Awards 2027** — Single Image / Street Photography, 3 frames (2026, free entry)
+- **Sony World Photography Awards 2027** — Single Image / Street Photography, 3 frames; Series / Perspectives, 5 frames (free entry)
+- **Luis Ferreira Alves International Photography Competition 2026–2027** — What the Street Keeps, 10 photographs (free entry; shortlist Feb–Mar 2027)
+- **Harmattan — Togo Photo Festival 2027** (Lomé, Togo) — What the Street Keeps, 12 images + statement + CV (free entry; announcement 18 Jan 2027)
 - **Siena International Photo Awards 2027** — *The Watcher*, Street Photography (free entry)
 - **RPS International Photography Exhibition 168** — *The Watcher*, single-image entry (free entry)
 - **Black+White Photography (UK)** — Salon (10 frames), Smartshots (4 frames), Last Frame (*The Watcher*)
