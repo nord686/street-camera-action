@@ -3,6 +3,7 @@
 Black & white street photography shot on iPhone. People, light and birds — wherever I am.
 
 - **Portfolio:** https://andymoro.surge.sh
+- **Light & Company — ten-frame essay:** https://andymoro.surge.sh/light-and-company.html
 - **Instagram:** https://www.instagram.com/street.camera.action/
 - **Threads:** https://www.threads.com/@street.camera.andy
 - **YouTube:** https://www.youtube.com/@andymorostreet — *Light & Company*, a 21-second film: https://youtu.be/rpnBuKl5z0g
