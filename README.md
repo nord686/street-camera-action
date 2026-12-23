@@ -13,6 +13,8 @@ Black & white street photography shot on iPhone. People, light and birds — whe
 - **YouTube:** https://www.youtube.com/@andymorostreet — *Light & Company*, a 21-second film: https://youtu.be/rpnBuKl5z0g
 - **Email:** street.camera.action@gmail.com
 - **Prints — signed editions:** https://andymoro.surge.sh/prints.html
+- **Light & Company — print gallery on ArtPal (fine art paper, canvas, framed, acrylic, metal; worldwide shipping):** https://www.artpal.com/streetcameraacti
+- **Light & Company — gallery on ArtMajeur (European online gallery for collectors):** https://www.artmajeur.com/andy-moro/en
 - **Redbubble shop — tees, totes, cases, posters (worldwide shipping):** https://www.redbubble.com/people/andymoro/shop
 - **LCE Photographer of the Year 2027 — nine live entries & People's Choice vote:** https://andymoro.surge.sh/lce-2027.html
 - **Trade sheet — for interior designers & architects:** https://andymoro.surge.sh/trade.html
